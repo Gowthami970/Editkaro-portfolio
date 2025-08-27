@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">Editkaro.in</div>
+  <nav>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#testimonials">Clients</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h1>Welcome to Editkaro.in</h1>
+    <p>Your one-stop solution for video editing & creative content</p>
+    <a href="#portfolio" class="btn">View Portfolio</a>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <div class="about-container">
+    <img src="assets/images/about.jpg" alt="About Editkaro.in">
+    <div>
+      <h2>About Us</h2>
+      <p>We specialize in editing reels, ads, documentaries, gaming content, football edits, e-commerce ads, color grading, and anime edits. Our creative team delivers engaging, professional content tailored to your needs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <p>At Editkaro.in, we specialize in creating engaging video content for every platform.</p>
+  <div class="services-container">
+    <div class="service-card">Short-form Videos</div>
+    <div class="service-card">Long-form Videos</div>
+    <div class="service-card">Gaming Videos</div>
+    <div class="service-card">Football Edits</div>
+    <div class="service-card">eCommerce Ads</div>
+    <div class="service-card">Documentary Style</div>
+    <div class="service-card">Color Grading</div>
+    <div class="service-card">Anime & Creative Edits</div>
+    <div class="service-card">Ad Campaigns</div>
+  </div>
+</section>
+
+<!-- Portfolio Section -->
+<section class="portfolio" id="portfolio">
+  <h2>Our Work</h2>
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="reels">Reels</button>
+    <button class="filter-btn" data-filter="ads">Ads</button>
+    <button class="filter-btn" data-filter="gaming">Gaming</button>
+    <button class="filter-btn" data-filter="football">Football</button>
+  </div>
+  <div class="portfolio-grid">
+    <!-- Portfolio items (with overlay buttons to play videos) -->
+    <div class="portfolio-item" data-category="reels">
+      <img src="assets/images/reels.jpg" alt="Reel">
+      <div class="overlay">
+        <h3>Reel Project</h3>
+        <button class="view-btn" data-video="assets/videos/reel-sample.mp4">View</button>
+      </div>
+    </div>
+    <div class="portfolio-item" data-category="ads">
+      <img src="assets/images/ads.avif" alt="Ad">
+      <div class="overlay">
+        <h3>Ad Campaign</h3>
+        <button class="view-btn" data-video="assets/videos/ad-sample.mp4">View</button>
+      </div>
+    </div>
+    <div class="portfolio-item" data-category="gaming">
+      <img src="assets/images/gaming.jpg" alt="Gaming">
+      <div class="overlay">
+        <h3>Gaming Edit</h3>
+        <button class="view-btn" data-video="assets/videos/gaming-sample.mp4">View</button>
+      </div>
+    </div>
+    <div class="portfolio-item" data-category="football">
+      <img src="assets/images/football.jpg" alt="Football">
+      <div class="overlay">
+        <h3>Football Edit</h3>
+        <button class="view-btn" data-video="assets/videos/football-sample.mp4">View</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <video id="lightbox-video" controls></video>
+</div>
+
+<!-- Testimonials Section -->
+<section class="testimonials" id="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonials-container">
+    <div class="testimonial-card">
+      <p>"Editkaro.in completely transformed our ad campaigns. The videos are professional and engaging!"</p>
+      <h4>- Rohan Sharma</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"Their gaming edits are next level. Super creative team that delivers on time."</p>
+      <h4>- Priya Mehta</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"From reels to documentaries, Editkaro.in always delivers high-quality content. Highly recommend!"</p>
+      <h4>- Aarav Singh</h4>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="team" id="team">
+  <h2>Meet Our Team</h2>
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="assets/images/team1.jpg" alt="Founder">
+      <h3>Rahul Sharma</h3>
+      <p>Founder & Video Editor</p>
+    </div>
+    <div class="team-member">
+      <img src="assets/images/team2.jpg" alt="Co-Founder">
+      <h3>Priya Verma</h3>
+      <p>Co-Founder & Marketing Head</p>
+    </div>
+    <div class="team-member">
+      <img src="assets/images/team3.jpg" alt="Creative Director">
+      <h3>Arjun Patel</h3>
+      <p>Creative Director</p>
+    </div>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats" id="stats">
+  <div class="stats-grid">
+    <div class="stat-box">
+      <h3>500+</h3>
+      <p>Videos Edited</p>
+    </div>
+    <div class="stat-box">
+      <h3>100+</h3>
+      <p>Happy Clients</p>
+    </div>
+    <div class="stat-box">
+      <h3>5+</h3>
+      <p>Years Experience</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+  <h2>Ready to Grow Your Brand?</h2>
+  <p>Let’s create amazing content together.</p>
+  <a href="#contact" class="cta-btn">Contact Us</a>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <h3>What services do you provide?</h3>
+    <p>We specialize in video editing, social media marketing, ads creation, gaming edits, and more.</p>
+  </div>
+  <div class="faq-item">
+    <h3>How long does a project take?</h3>
+    <p>Depends on the complexity—short edits may take 2-3 days, while bigger projects take 1-2 weeks.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Which formats do you deliver?</h3>
+    <p>We provide MP4, MOV, and custom formats suitable for social platforms and ads.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Do you offer revisions?</h3>
+    <p>Yes, we provide up to 2 free revisions to ensure satisfaction.</p>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/your-form-id" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <div class="socials">
+    <a href="https://instagram.com/editkaro.in" target="_blank">Instagram</a>
+    <a href="https://youtube.com/@editkaro" target="_blank">YouTube</a>
+    <a href="https://linkedin.com/company/editkaro" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Editkaro.in | Designed with ❤️ by Editkaro Team</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
